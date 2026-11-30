@@ -59,16 +59,6 @@
 <tr><td align="center"><strong>J-Drive</strong></td><td align="center">A file manager that stores files in each user’s Telegram channel and keeps file metadata in MongoDB.</td><td align="center">React · Vite · Tailwind CSS · Node.js · Express · MongoDB · Mongoose</td><td align="center"><a href="https://github.com/choudharyjayesh668/J-Drive">Repository</a> · <a href="https://j-drive.vercel.app/">Live demo</a></td></tr>
 </table>
 
-<table align="center" width="100%" border="0" cellspacing="6" cellpadding="6">
-<tr>
-<td width="100%" align="center" valign="top">
-  <strong>JiluDB</strong><br>
-  A learning-focused document database built from scratch, with CRUD operations and file-based persistence.<br>
-  <sub>Java · <a href="https://github.com/choudharyjayesh668/JiluDB">GitHub repository</a></sub>
-</td>
-</tr>
-</table>
-
 <h2 align="center">Connect</h2>
 
 <p align="center"><a href="https://portfolio-rho-hazel-aip764oal1.vercel.app">Portfolio</a> · <a href="https://x.com/jilu_choudhary">X / Twitter</a> · <a href="https://www.instagram.com/jayeshchoudhayy/">Instagram</a> · <a href="https://github.com/choudharyjayesh668">GitHub</a> · <a href="https://www.linkedin.com/in/jayesh-choudhary-8b7201360/">LinkedIn</a></p>
