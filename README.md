@@ -51,14 +51,6 @@
   </td></tr>
 </table>
 
-<h2 align="center">Contribution trail</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/output/github-contribution-grid-snake.svg" alt="Animated snake moving through my GitHub contribution graph">
-</p>
-
-<p align="center">The contribution snake is generated daily by GitHub Actions. You can also run it from the Actions tab.</p>
-
 <h2 align="center">Selected projects</h2>
 
 <table align="center" width="100%" border="1" cellspacing="0" cellpadding="6">
