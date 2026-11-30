@@ -32,7 +32,7 @@
 </tr>
 </table>
 </p>
-<br><br>
+<br>
 <table width="100%">
   <tr><th align="center">Tech Stack</th></tr>
   <tr><td align="center">
