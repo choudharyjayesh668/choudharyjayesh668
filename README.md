@@ -1,69 +1,11 @@
-<h1 align="center">Jayesh Choudhary</h1>
-
-<p align="center">
-  <a href="https://portfolio-rho-hazel-aip764oal1.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://x.com/jilu_choudhary"><img alt="X" src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white"></a>
-  <a href="https://www.instagram.com/jayeshchoudhayy/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="https://github.com/choudharyjayesh668"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/jayesh-choudhary-8b7201360/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-</p>
-
-<p align="center">I build useful software across web and backend systems, and enjoy turning ideas into working products.</p>
-
-<h2 align="center">Hackathons</h2>
-
-<table align="center" width="100%" border="0" cellspacing="6" cellpadding="6">
-<tr>
-<td width="33%" align="center" valign="top">
-  <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/zerohour.jpg" width="180" alt="ZeroHour hackathon logo"><br>
-  <strong>State-Level Hackathon 2nd Place</strong><br>
-  <sub><a href="https://unstop.com/p/zerohour-shunya-club-1797247">Official event page</a></sub>
-</td>
-<td width="33%" align="center" valign="top">
-  <img src="https://yugaantar.org/art/logo-960.webp" width="180" alt="Yugaantar event logo"><br>
-  <strong>5th Place · DevForge (130 teams)</strong><br>
-  <sub><a href="https://yugaantar.org">Official event page</a></sub>
-</td>
-<td width="33%" align="center" valign="top">
-  <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/machzero.jpg" width="180" alt="MachZero hackathon logo"><br>
-  <strong>2nd Place</strong><br>
-  <sub><a href="https://machzero.vercel.app">Official event page</a></sub>
-</td>
-</tr>
-</table>
-</p>
-
-
-<h2 align="center">Technologies</h2>
-
-<p align="center">One toolbox spanning languages, web development, databases, delivery tools, and software fundamentals.</p>
-
-<table align="center" width="90%" border="1" bordercolor="#30363d" cellspacing="4" cellpadding="8">
-<tr><td align="center" valign="middle" width="10%"><a href="https://dev.java/learn/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/java.svg" width="36" height="36" alt="Java logo"></a><br><sub>Java</sub></td><td align="center" valign="middle" width="10%"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/javascript.svg" width="36" height="36" alt="JavaScript logo"></a><br><sub>JavaScript</sub></td><td align="center" valign="middle" width="10%"><a href="https://www.typescriptlang.org/docs/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/skills/typescript.svg" width="36" height="36" alt="TypeScript logo"></a><br><sub>TypeScript</sub></td><td align="center" valign="middle" width="10%"><a href="https://en.cppreference.com/w/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/cpp.svg" width="36" height="36" alt="C++ logo"></a><br><sub>C++</sub></td><td align="center" valign="middle" width="10%"><a href="https://docs.python.org/3/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/python.svg" width="36" height="36" alt="Python logo"></a><br><sub>Python</sub></td><td align="center" valign="middle" width="10%"><a href="https://www.swift.org/documentation/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/swift.svg" width="36" height="36" alt="Swift logo"></a><br><sub>Swift</sub></td><td align="center" valign="middle" width="10%"><a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/html.svg" width="36" height="36" alt="HTML logo"></a><br><sub>HTML</sub></td><td align="center" valign="middle" width="10%"><a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/css.svg" width="36" height="36" alt="CSS logo"></a><br><sub>CSS</sub></td><td align="center" valign="middle" width="10%"><a href="https://react.dev/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/react.svg" width="36" height="36" alt="React.js logo"></a><br><sub>React.js</sub></td><td align="center" valign="middle" width="10%"><a href="https://ejs.co/"><img src="https://cdn.simpleicons.org/ejs/A91E50" width="36" height="36" alt="EJS logo"></a><br><sub>EJS</sub></td></tr>
-<tr><td width="10%">&nbsp;</td><td align="center" valign="middle" width="10%"><a href="https://vite.dev/guide/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/vite.svg" width="36" height="36" alt="Vite logo"></a><br><sub>Vite</sub></td><td align="center" valign="middle" width="10%"><a href="https://getbootstrap.com/docs/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/skills/bootstrap.svg" width="36" height="36" alt="Bootstrap logo"></a><br><sub>Bootstrap</sub></td><td align="center" valign="middle" width="10%"><a href="https://tailwindcss.com/docs"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/skills/tailwindcss.svg" width="36" height="36" alt="Tailwind CSS logo"></a><br><sub>Tailwind CSS</sub></td><td align="center" valign="middle" width="10%"><a href="https://nodejs.org/docs/latest/api/"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="36" height="36" alt="Node.js logo"></a><br><sub>Node.js</sub></td><td align="center" valign="middle" width="10%"><a href="https://expressjs.com/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/express.svg" width="36" height="36" alt="Express.js logo"></a><br><sub>Express.js</sub></td><td align="center" valign="middle" width="10%"><a href="https://mongoosejs.com/docs/"><img src="https://cdn.simpleicons.org/mongoose/880000" width="36" height="36" alt="Mongoose logo"></a><br><sub>Mongoose</sub></td><td align="center" valign="middle" width="10%"><a href="https://www.mongodb.com/docs/"><img src="https://cdn.simpleicons.org/mongodb/47A248" width="36" height="36" alt="MongoDB logo"></a><br><sub>MongoDB</sub></td><td align="center" valign="middle" width="10%"><a href="https://redis.io/docs/latest/"><img src="https://cdn.simpleicons.org/redis/FF4438" width="36" height="36" alt="Redis logo"></a><br><sub>Redis</sub></td><td width="10%">&nbsp;</td></tr>
-<tr><td width="10%">&nbsp;</td><td align="center" valign="middle" width="10%"><a href="https://dev.mysql.com/doc/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/mysql.svg" width="36" height="36" alt="MySQL logo"></a><br><sub>MySQL</sub></td><td align="center" valign="middle" width="10%"><a href="https://www.postgresql.org/docs/"><img src="https://cdn.simpleicons.org/postgresql/4169E1" width="36" height="36" alt="PostgreSQL logo"></a><br><sub>PostgreSQL</sub></td><td align="center" valign="middle" width="10%"><a href="https://git-scm.com/doc"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/git.svg" width="36" height="36" alt="Git logo"></a><br><sub>Git</sub></td><td align="center" valign="middle" width="10%"><a href="https://docs.github.com/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/github.svg" width="36" height="36" alt="GitHub logo"></a><br><sub>GitHub</sub></td><td align="center" valign="middle" width="10%"><a href="https://docs.github.com/actions"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/skills/githubactions.svg" width="36" height="36" alt="CI/CD logo"></a><br><sub>CI/CD</sub></td><td align="center" valign="middle" width="10%"><a href="https://docs.docker.com/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/skills/docker.svg" width="36" height="36" alt="Docker logo"></a><br><sub>Docker</sub></td><td align="center" valign="middle" width="10%"><a href="https://learning.postman.com/docs/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/skills/postman.svg" width="36" height="36" alt="Postman logo"></a><br><sub>Postman</sub></td><td width="10%">&nbsp;</td><td width="10%">&nbsp;</td></tr>
-<tr><td width="10%">&nbsp;</td><td width="10%">&nbsp;</td><td align="center" valign="middle" width="10%"><a href="https://vercel.com/docs"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/skills/vercel.svg" width="36" height="36" alt="Vercel logo"></a><br><sub>Vercel</sub></td><td align="center" valign="middle" width="10%"><a href="https://render.com/docs"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/skills/render.svg" width="36" height="36" alt="Render logo"></a><br><sub>Render</sub></td><td align="center" valign="middle" width="10%"><a href="https://docs.railway.com/"><img src="https://cdn.simpleicons.org/railway/0B0D0E" width="36" height="36" alt="Railway logo"></a><br><sub>Railway</sub></td><td align="center" valign="middle" width="10%"><a href="https://www.geeksforgeeks.org/dsa/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/java.svg" width="36" height="36" alt="DSA logo"></a><br><sub>DSA</sub></td><td align="center" valign="middle" width="10%"><a href="https://docs.oracle.com/javase/tutorial/java/concepts/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/java.svg" width="36" height="36" alt="OOPs logo"></a><br><sub>OOPs</sub></td><td align="center" valign="middle" width="10%"><a href="https://restfulapi.net/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/skills/postman.svg" width="36" height="36" alt="REST API logo"></a><br><sub>REST API</sub></td><td width="10%">&nbsp;</td><td width="10%">&nbsp;</td></tr>
-<tr><td width="10%">&nbsp;</td><td width="10%">&nbsp;</td><td width="10%">&nbsp;</td><td align="center" valign="middle" width="10%"><a href="https://developer.mozilla.org/en-US/docs/Glossary/MVC"><img src="https://cdn.simpleicons.org/modelcontextprotocol/6B7280" width="36" height="36" alt="MVC logo"></a><br><sub>MVC</sub></td><td align="center" valign="middle" width="10%"><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Authentication"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/skills/auth.svg" width="36" height="36" alt="Auth logo"></a><br><sub>Auth</sub></td><td align="center" valign="middle" width="10%"><a href="https://jwt.io/introduction"><img src="https://cdn.simpleicons.org/jsonwebtokens/000000" width="36" height="36" alt="JWT logo"></a><br><sub>JWT</sub></td><td align="center" valign="middle" width="10%"><a href="https://www.postgresql.org/docs/"><img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/mysql.svg" width="36" height="36" alt="Database Design logo"></a><br><sub>Database Design</sub></td><td width="10%">&nbsp;</td><td width="10%">&nbsp;</td><td width="10%">&nbsp;</td></tr>
-<tr><td width="10%">&nbsp;</td><td width="10%">&nbsp;</td><td width="10%">&nbsp;</td><td width="10%">&nbsp;</td><td align="center" valign="middle" width="10%"><a href="https://grafana.com/docs/"><img src="https://cdn.simpleicons.org/grafana/F46800" width="36" height="36" alt="Grafana logo"></a><br><sub>Grafana</sub></td><td align="center" valign="middle" width="10%"><a href="https://grafana.com/docs/k6/latest/"><img src="https://cdn.simpleicons.org/k6/7D64FF" width="36" height="36" alt="k6 logo"></a><br><sub>k6</sub></td><td width="10%">&nbsp;</td><td width="10%">&nbsp;</td><td width="10%">&nbsp;</td><td width="10%">&nbsp;</td></tr>
-</table>
-<h2 align="center">Contribution trail</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/output/github-contribution-grid-snake.svg" alt="Animated snake moving through my GitHub contribution graph">
-</p>
-
-<p align="center">The contribution snake is generated daily by GitHub Actions. You can also run it from the Actions tab.</p>
-
-<h2 align="center">Selected projects</h2>
-
-<table align="center" width="100%" border="1" cellspacing="0" cellpadding="6">
-<tr><th align="center">Project</th><th align="center">What it does</th><th align="center">Stack</th><th align="center">Links</th></tr>
-<tr><td align="center"><strong>QuickQuit</strong></td><td align="center">A native macOS utility that sends a normal quit request to running apps from a keyboard shortcut.</td><td align="center">Swift 6</td><td align="center"><a href="https://github.com/choudharyjayesh668/QuickQuit">Repository</a> · <a href="https://www.npmjs.com/package/quickquit">npm package</a></td></tr>
-<tr><td align="center"><strong>Monsoon Twin</strong></td><td align="center">A weather digital twin that forecasts across a 32 × 36 grid, with autoregressive forecasts and perturbation-based what-if scenarios.</td><td align="center">Python · PyTorch · MLX · FastAPI · NumPy</td><td align="center"><a href="https://github.com/choudharyjayesh668/monsoon-twin">Repository</a> · <a href="https://monsoon-twin-production.up.railway.app">Live demo</a></td></tr>
-<tr><td align="center"><strong>J-Drive</strong></td><td align="center">A file manager that stores files in each user’s Telegram channel and keeps file metadata in MongoDB.</td><td align="center">React · Vite · Tailwind CSS · Node.js · Express · MongoDB · Mongoose</td><td align="center"><a href="https://github.com/choudharyjayesh668/J-Drive">Repository</a> · <a href="https://j-drive.vercel.app/">Live demo</a></td></tr>
-<tr><td align="center"><strong>JiluDB</strong></td><td align="center">A learning-focused document database built from scratch, with CRUD operations and file-based persistence.</td><td align="center">Java</td><td align="center"><a href="https://github.com/choudharyjayesh668/JiluDB">Repository</a></td></tr>
-</table>
-
-<h2 align="center">Connect</h2>
-
-<p align="center"><a href="https://portfolio-rho-hazel-aip764oal1.vercel.app">Portfolio</a> · <a href="https://x.com/jilu_choudhary">X / Twitter</a> · <a href="https://www.instagram.com/jayeshchoudhayy/">Instagram</a> · <a href="https://github.com/choudharyjayesh668">GitHub</a> · <a href="https://www.linkedin.com/in/jayesh-choudhary-8b7201360/">LinkedIn</a></p>
+- Java
+- JavaScript
+- TypeScript
+- C++
+- Python
+- Swift
+- React.js
+- Node.js
+- MongoDB
+- Redis
+- PostgreSQL
