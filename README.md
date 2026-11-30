@@ -57,7 +57,16 @@
 <tr><td align="center"><strong>QuickQuit</strong></td><td align="center">A native macOS utility that sends a normal quit request to running apps from a keyboard shortcut.</td><td align="center">Swift 6</td><td align="center"><a href="https://github.com/choudharyjayesh668/QuickQuit">Repository</a> · <a href="https://www.npmjs.com/package/quickquit">npm package</a></td></tr>
 <tr><td align="center"><strong>Monsoon Twin</strong></td><td align="center">A weather digital twin that forecasts across a 32 × 36 grid, with autoregressive forecasts and perturbation-based what-if scenarios.</td><td align="center">Python · PyTorch · MLX · FastAPI · NumPy</td><td align="center"><a href="https://github.com/choudharyjayesh668/monsoon-twin">Repository</a> · <a href="https://monsoon-twin-production.up.railway.app">Live demo</a></td></tr>
 <tr><td align="center"><strong>J-Drive</strong></td><td align="center">A file manager that stores files in each user’s Telegram channel and keeps file metadata in MongoDB.</td><td align="center">React · Vite · Tailwind CSS · Node.js · Express · MongoDB · Mongoose</td><td align="center"><a href="https://github.com/choudharyjayesh668/J-Drive">Repository</a> · <a href="https://j-drive.vercel.app/">Live demo</a></td></tr>
-<tr><td align="center"><strong>JiluDB</strong></td><td align="center">A learning-focused document database built from scratch, with CRUD operations and file-based persistence.</td><td align="center">Java</td><td align="center"><a href="https://github.com/choudharyjayesh668/JiluDB">Repository</a></td></tr>
+</table>
+
+<table align="center" width="100%" border="0" cellspacing="6" cellpadding="6">
+<tr>
+<td width="100%" align="center" valign="top">
+  <strong>JiluDB</strong><br>
+  A learning-focused document database built from scratch, with CRUD operations and file-based persistence.<br>
+  <sub>Java · <a href="https://github.com/choudharyjayesh668/JiluDB">GitHub repository</a></sub>
+</td>
+</tr>
 </table>
 
 <h2 align="center">Connect</h2>
