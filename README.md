@@ -15,14 +15,14 @@
 <table align="center" width="100%" border="0" cellspacing="6" cellpadding="6">
 <tr>
 <td width="33%" align="center" valign="top">
+  <img src="https://yugaantar.org/art/logo-960.webp" width="180" alt="Yugaantar event logo"><br>
+  <strong>National-Level Hackathon · Top 8 (130 teams)</strong><br>
+  <sub><a href="https://yugaantar.org">Official event page</a></sub>
+</td>
+<td width="33%" align="center" valign="top">
   <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/zerohour.jpg" width="180" alt="ZeroHour hackathon logo"><br>
   <strong>State-Level Hackathon 2nd Place</strong><br>
   <sub><a href="https://unstop.com/p/zerohour-shunya-club-1797247">Official event page</a></sub>
-</td>
-<td width="33%" align="center" valign="top">
-  <img src="https://yugaantar.org/art/logo-960.webp" width="180" alt="Yugaantar event logo"><br>
-  <strong>5th Place · DevForge (130 teams)</strong><br>
-  <sub><a href="https://yugaantar.org">Official event page</a></sub>
 </td>
 <td width="33%" align="center" valign="top">
   <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/machzero.jpg" width="180" alt="MachZero hackathon logo"><br>
