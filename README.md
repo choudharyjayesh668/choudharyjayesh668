@@ -36,7 +36,17 @@
 <table width="100%">
   <tr><th align="center">Tech Stack</th></tr>
   <tr><td align="center">
-    <sub><img src="assets/tech/cpp.svg" width="14" height="14" align="absmiddle" alt="">&#8239;C++&nbsp;&nbsp;<img src="assets/tech/java.svg" width="14" height="14" align="absmiddle" alt="">&#8239;Java&nbsp;&nbsp;<img src="assets/skills/typescript.svg" width="14" height="14" align="absmiddle" alt="">&#8239;TypeScript&nbsp;&nbsp;<img src="assets/tech/javascript.svg" width="14" height="14" align="absmiddle" alt="">&#8239;JavaScript&nbsp;&nbsp;<img src="assets/tech/postgresql.svg" width="14" height="14" align="absmiddle" alt="">&#8239;PostgreSQL&nbsp;&nbsp;<img src="assets/tech/mongodb.svg" width="14" height="14" align="absmiddle" alt="">&#8239;MongoDB&nbsp;&nbsp;<img src="assets/tech/redis.svg" width="14" height="14" align="absmiddle" alt="">&#8239;Redis&nbsp;&nbsp;<img src="assets/tech/nodejs.svg" width="14" height="14" align="absmiddle" alt="">&#8239;Node.js&nbsp;&nbsp;<img src="assets/tech/react.svg" width="14" height="14" align="absmiddle" alt="">&#8239;React&nbsp;&nbsp;<img src="assets/tech/swift.svg" width="14" height="14" align="absmiddle" alt="">&#8239;Swift&nbsp;&nbsp;<img src="assets/tech/python.svg" width="14" height="14" align="absmiddle" alt="">&#8239;Python</sub>
+    <img src="assets/tech/cpp.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;C++ &nbsp;·
+    <img src="assets/tech/java.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Java &nbsp;·
+    <img src="assets/skills/typescript.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;TypeScript &nbsp;·
+    <img src="assets/tech/javascript.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;JavaScript &nbsp;·
+    <img src="assets/tech/postgresql.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;PostgreSQL &nbsp;·
+    <img src="assets/tech/mongodb.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;MongoDB &nbsp;·
+    <img src="assets/tech/redis.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Redis &nbsp;·
+    <img src="assets/tech/nodejs.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Node.js &nbsp;·
+    <img src="assets/tech/react.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;React &nbsp;·
+    <img src="assets/tech/swift.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Swift &nbsp;·
+    <img src="assets/tech/python.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Python
   </td></tr>
 </table>
 
