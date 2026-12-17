@@ -32,24 +32,6 @@
 </tr>
 </table>
 </p>
-<br>
-<table align="center" width="100%">
-  <tr><th align="center">Tech Stack</th></tr>
-  <tr><td align="center">
-    <img src="assets/tech/cpp.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;C++ &nbsp;·
-    <img src="assets/tech/java.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Java &nbsp;·
-    <img src="assets/skills/typescript.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;TypeScript &nbsp;·
-    <img src="assets/tech/javascript.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;JavaScript &nbsp;·
-    <img src="assets/tech/postgresql.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;PostgreSQL &nbsp;·
-    <img src="assets/tech/mongodb.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;MongoDB &nbsp;·
-    <img src="assets/tech/redis.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Redis &nbsp;·
-    <img src="assets/tech/nodejs.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Node.js &nbsp;·
-    <img src="assets/tech/react.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;React &nbsp;·
-    <br><img src="assets/tech/swift.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Swift &nbsp;·
-    <img src="assets/tech/python.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Python
-  </td></tr>
-</table>
-
 <h2 align="center">Open Source Contributions</h2>
 
 <table align="center" width="100%" border="0" cellspacing="6" cellpadding="6">
@@ -86,6 +68,24 @@
   <sub><a href="https://speakfree-website.vercel.app/">Website</a> · <a href="https://github.com/choudharyjayesh668/speakfree">Repository</a></sub>
 </td>
 </tr>
+</table>
+
+<br>
+<table align="center" width="100%">
+  <tr><th align="center">Tech Stack</th></tr>
+  <tr><td align="center">
+    <img src="assets/tech/cpp.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;C++ &nbsp;·
+    <img src="assets/tech/java.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Java &nbsp;·
+    <img src="assets/skills/typescript.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;TypeScript &nbsp;·
+    <img src="assets/tech/javascript.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;JavaScript &nbsp;·
+    <img src="assets/tech/postgresql.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;PostgreSQL &nbsp;·
+    <img src="assets/tech/mongodb.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;MongoDB &nbsp;·
+    <img src="assets/tech/redis.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Redis &nbsp;·
+    <img src="assets/tech/nodejs.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Node.js &nbsp;·
+    <img src="assets/tech/react.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;React &nbsp;·
+    <br><img src="assets/tech/swift.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Swift &nbsp;·
+    <img src="assets/tech/python.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Python
+  </td></tr>
 </table>
 
 <h2 align="center">Connect</h2>
