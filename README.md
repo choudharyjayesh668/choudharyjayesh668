@@ -52,11 +52,24 @@
 
 <h2 align="center">Selected projects</h2>
 
-<table align="center" width="100%" border="1" cellspacing="0" cellpadding="6">
-<tr><th align="center">Project</th><th align="center">What it does</th><th align="center">Stack</th><th align="center">Links</th></tr>
-<tr><td align="center"><strong>QuickQuit</strong></td><td align="center">A native macOS utility that sends a normal quit request to running apps from a keyboard shortcut.</td><td align="center">Swift 6</td><td align="center"><a href="https://github.com/choudharyjayesh668/QuickQuit">Repository</a> · <a href="https://www.quickquit.site">Website</a></td></tr>
-<tr><td align="center"><strong>Monsoon Twin</strong></td><td align="center">A weather digital twin that forecasts across a 32 × 36 grid, with autoregressive forecasts and perturbation-based what-if scenarios.</td><td align="center">Python · PyTorch · MLX · FastAPI · NumPy</td><td align="center"><a href="https://github.com/choudharyjayesh668/monsoon-twin">Repository</a> · <a href="https://monsoon-twin-production.up.railway.app">Live demo</a></td></tr>
-<tr><td align="center"><strong>J-Drive</strong></td><td align="center">A file manager that stores files in each user’s Telegram channel and keeps file metadata in MongoDB.</td><td align="center">React · Vite · Tailwind CSS · Node.js · Express · MongoDB · Mongoose</td><td align="center"><a href="https://github.com/choudharyjayesh668/J-Drive">Repository</a> · <a href="https://j-drive.vercel.app/">Live demo</a></td></tr>
+<table align="center" width="100%" border="0" cellspacing="6" cellpadding="6">
+<tr>
+<td width="33%" align="center" valign="top">
+  <strong>QuickQuit</strong><br>
+  Quit open Mac apps with one keyboard shortcut.<br>
+  <sub><a href="https://www.npmjs.com/package/quickquit">npm</a> · <a href="https://www.quickquit.site/">Website</a> · <a href="https://github.com/choudharyjayesh668/QuickQuit">Repository</a></sub>
+</td>
+<td width="33%" align="center" valign="top">
+  <strong>J-Drive</strong><br>
+  Organize files stored in your own Telegram channel.<br>
+  <sub><a href="https://j-drive.vercel.app/">Website</a> · <a href="https://github.com/choudharyjayesh668/J-Drive">Repository</a></sub>
+</td>
+<td width="33%" align="center" valign="top">
+  <strong>SpeakFree</strong><br>
+  Dictate text in any Mac app by holding the Fn key.<br>
+  <sub><a href="https://www.npmjs.com/package/speakfree">npm</a> · <a href="https://speakfree-website.vercel.app/">Website</a> · <a href="https://github.com/choudharyjayesh668/speakfree">Repository</a></sub>
+</td>
+</tr>
 </table>
 
 <h2 align="center">Connect</h2>
