@@ -1,11 +1,11 @@
 <h1 align="center">Jayesh Choudhary</h1>
 
 <p align="center">
-  <a href="https://portfolio-rho-hazel-aip764oal1.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://x.com/jilu_choudhary"><img alt="X" src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white"></a>
-  <a href="https://www.instagram.com/jayeshchoudhayy/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="https://github.com/choudharyjayesh668"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/jayesh-choudhary-8b7201360/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://portfolio-rho-hazel-aip764oal1.vercel.app"><img alt="Portfolio" src="assets/badges/portfolio.svg"></a>
+  <a href="https://x.com/jilu_choudhary"><img alt="X" src="assets/badges/x.svg"></a>
+  <a href="https://www.instagram.com/jayeshchoudhayy/"><img alt="Instagram" src="assets/badges/instagram.svg"></a>
+  <a href="https://github.com/choudharyjayesh668"><img alt="GitHub" src="assets/badges/github.svg"></a>
+  <a href="https://www.linkedin.com/in/jayesh-choudhary-8b7201360/"><img alt="LinkedIn" src="assets/badges/linkedin.svg"></a>
 </p>
 
 <p align="center">I build useful software across web and backend systems, and enjoy turning ideas into working products.</p>
@@ -15,17 +15,17 @@
 <table align="center" width="100%" border="0" cellspacing="6" cellpadding="6">
 <tr>
 <td width="33%" align="center" valign="top">
-  <img src="https://yugaantar.org/art/logo-960.webp" width="180" alt="Yugaantar event logo"><br>
+  <img src="assets/yugaantar.png" width="180" alt="Yugaantar event logo"><br>
   <strong>National-Level Hackathon · Top 8 (130 teams)</strong><br>
   <sub><a href="https://yugaantar.org">Official event page</a></sub>
 </td>
 <td width="33%" align="center" valign="top">
-  <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/zerohour.jpg" width="180" alt="ZeroHour hackathon logo"><br>
+  <img src="assets/zerohour.jpg" width="180" alt="ZeroHour hackathon logo"><br>
   <strong>State-Level Hackathon 2nd Place</strong><br>
   <sub><a href="https://unstop.com/p/zerohour-shunya-club-1797247">Official event page</a></sub>
 </td>
 <td width="33%" align="center" valign="top">
-  <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/machzero.jpg" width="180" alt="MachZero hackathon logo"><br>
+  <img src="assets/machzero.jpg" width="180" alt="MachZero hackathon logo"><br>
   <strong>2nd Place</strong><br>
   <sub><a href="https://machzero.vercel.app">Official event page</a></sub>
 </td>
@@ -36,17 +36,17 @@
 <table width="100%">
   <tr><th align="center">Tech Stack</th></tr>
   <tr><td align="center">
-    <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/java.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Java &nbsp;·
-    <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/javascript.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;JavaScript &nbsp;·
-    <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/skills/typescript.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;TypeScript &nbsp;·
-    <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/cpp.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;C++ &nbsp;·
-    <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/python.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Python &nbsp;·
-    <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/swift.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Swift &nbsp;·
-    <img src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/main/assets/tech/react.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;React.js &nbsp;·
-    <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="16" height="16" align="absmiddle" alt="">&nbsp;Node.js &nbsp;·
-    <img src="https://cdn.simpleicons.org/mongodb/47A248" width="16" height="16" align="absmiddle" alt="">&nbsp;MongoDB &nbsp;·
-    <img src="https://cdn.simpleicons.org/redis/FF4438" width="16" height="16" align="absmiddle" alt="">&nbsp;Redis &nbsp;·
-    <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="16" height="16" align="absmiddle" alt="">&nbsp;PostgreSQL
+    <img src="assets/tech/java.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Java &nbsp;·
+    <img src="assets/tech/javascript.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;JavaScript &nbsp;·
+    <img src="assets/skills/typescript.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;TypeScript &nbsp;·
+    <img src="assets/tech/cpp.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;C++ &nbsp;·
+    <img src="assets/tech/python.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Python &nbsp;·
+    <img src="assets/tech/swift.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Swift &nbsp;·
+    <img src="assets/tech/react.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;React.js &nbsp;·
+    <img src="assets/tech/nodejs.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Node.js &nbsp;·
+    <img src="assets/tech/mongodb.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;MongoDB &nbsp;·
+    <img src="assets/tech/redis.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Redis &nbsp;·
+    <img src="assets/tech/postgresql.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;PostgreSQL
   </td></tr>
 </table>
 

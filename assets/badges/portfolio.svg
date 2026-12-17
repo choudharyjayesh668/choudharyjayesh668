@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="115" height="28" role="img" aria-label="Portfolio">
+  <rect width="115" height="28" fill="#111827"/>
+  <g fill="white" transform="translate(10 7) scale(.58333)"><path d="M24 22.525H0l12-21.05 12 21.05z"/></g>
+  <text x="31" y="18" fill="white" font-family="Verdana,Arial,sans-serif" font-weight="bold" font-size="11" letter-spacing="1">PORTFOLIO</text>
+</svg>
