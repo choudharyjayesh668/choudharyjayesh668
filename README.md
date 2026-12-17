@@ -55,16 +55,19 @@
 <table align="center" width="100%" border="0" cellspacing="6" cellpadding="6">
 <tr>
 <td width="33%" align="center" valign="top">
+  <img src="assets/projects/quickquit.png" width="80" height="80" alt=""><br>
   <strong>QuickQuit</strong><br>
   Quit open Mac apps with one keyboard shortcut.<br>
   <sub><a href="https://www.npmjs.com/package/quickquit">npm</a> · <a href="https://www.quickquit.site/">Website</a> · <a href="https://github.com/choudharyjayesh668/QuickQuit">Repository</a></sub>
 </td>
 <td width="33%" align="center" valign="top">
+  <img src="assets/projects/j-drive.svg" width="80" height="80" alt=""><br>
   <strong>J-Drive</strong><br>
   Organize files stored in your own Telegram channel.<br>
   <sub><a href="https://j-drive.vercel.app/">Website</a> · <a href="https://github.com/choudharyjayesh668/J-Drive">Repository</a></sub>
 </td>
 <td width="33%" align="center" valign="top">
+  <img src="assets/projects/speakfree.png" width="80" height="80" alt=""><br>
   <strong>SpeakFree</strong><br>
   Dictate text in any Mac app by holding the Fn key.<br>
   <sub><a href="https://www.npmjs.com/package/speakfree">npm</a> · <a href="https://speakfree-website.vercel.app/">Website</a> · <a href="https://github.com/choudharyjayesh668/speakfree">Repository</a></sub>
