@@ -33,7 +33,7 @@
 </table>
 </p>
 <br>
-<table width="100%">
+<table align="center" width="100%">
   <tr><th align="center">Tech Stack</th></tr>
   <tr><td align="center">
     <img src="assets/tech/cpp.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;C++ &nbsp;·
