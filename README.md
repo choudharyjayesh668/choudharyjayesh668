@@ -50,6 +50,19 @@
   </td></tr>
 </table>
 
+<h2 align="center">Open Source Contributions</h2>
+
+<table align="center" width="100%" border="0" cellspacing="6" cellpadding="6">
+<tr>
+<td width="100%" align="center" valign="top">
+  <img src="https://avatars.githubusercontent.com/u/476009?v=4" width="64" height="64" alt=""><br>
+  <strong>Adobe · React Spectrum</strong><br>
+  Fixed missing accessible labels in custom fields and restored arrow positioning in popovers and tooltips.<br>
+  <sub><a href="https://github.com/adobe/react-spectrum/pull/11126">Merged pull request #11126</a></sub>
+</td>
+</tr>
+</table>
+
 <h2 align="center">Projects</h2>
 
 <table align="center" width="100%" border="0" cellspacing="6" cellpadding="6">
@@ -71,19 +84,6 @@
   <strong>SpeakFree</strong><br>
   Dictate text in any Mac app by holding the Fn key.<br>
   <sub><a href="https://speakfree-website.vercel.app/">Website</a> · <a href="https://github.com/choudharyjayesh668/speakfree">Repository</a></sub>
-</td>
-</tr>
-</table>
-
-<h2 align="center">Open Source Contributions</h2>
-
-<table align="center" width="100%" border="0" cellspacing="6" cellpadding="6">
-<tr>
-<td width="100%" align="center" valign="top">
-  <img src="https://avatars.githubusercontent.com/u/476009?v=4" width="64" height="64" alt=""><br>
-  <strong>Adobe · React Spectrum</strong><br>
-  Fixed missing accessible labels in custom fields and restored arrow positioning in popovers and tooltips.<br>
-  <sub><a href="https://github.com/adobe/react-spectrum/pull/11126">Merged pull request #11126</a></sub>
 </td>
 </tr>
 </table>
