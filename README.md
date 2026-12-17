@@ -45,7 +45,7 @@
     <img src="assets/tech/redis.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Redis &nbsp;·
     <img src="assets/tech/nodejs.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Node.js &nbsp;·
     <img src="assets/tech/react.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;React &nbsp;·
-    <img src="assets/tech/swift.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Swift &nbsp;·
+    <br><img src="assets/tech/swift.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Swift &nbsp;·
     <img src="assets/tech/python.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Python
   </td></tr>
 </table>
