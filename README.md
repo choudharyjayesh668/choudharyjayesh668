@@ -1,13 +1,11 @@
 <h1 align="center">Jayesh Choudhary</h1>
 
 <p align="center">
-  <strong>
-    <a href="https://portfolio-rho-hazel-aip764oal1.vercel.app">Portfolio</a> ·
-    <a href="https://x.com/jilu_choudhary">X</a> ·
-    <a href="https://www.instagram.com/jayeshchoudhayy/">Instagram</a> ·
-    <a href="https://github.com/choudharyjayesh668">GitHub</a> ·
-    <a href="https://www.linkedin.com/in/jayesh-choudhary-8b7201360/">LinkedIn</a>
-  </strong>
+  <a href="https://portfolio-rho-hazel-aip764oal1.vercel.app"><img alt="Portfolio" src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/d4f8008c42c1d271db8fd472b751386d387c8a16/assets/badges/portfolio.svg" width="115" height="28"></a>
+  <a href="https://x.com/jilu_choudhary"><img alt="X" src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/d4f8008c42c1d271db8fd472b751386d387c8a16/assets/badges/x.svg" width="49" height="28"></a>
+  <a href="https://www.instagram.com/jayeshchoudhayy/"><img alt="Instagram" src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/d4f8008c42c1d271db8fd472b751386d387c8a16/assets/badges/instagram.svg" width="118" height="28"></a>
+  <a href="https://github.com/choudharyjayesh668"><img alt="GitHub" src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/d4f8008c42c1d271db8fd472b751386d387c8a16/assets/badges/github.svg" width="91" height="28"></a>
+  <a href="https://www.linkedin.com/in/jayesh-choudhary-8b7201360/"><img alt="LinkedIn" src="https://raw.githubusercontent.com/choudharyjayesh668/choudharyjayesh668/d4f8008c42c1d271db8fd472b751386d387c8a16/assets/badges/linkedin.svg" width="103" height="28"></a>
 </p>
 
 <p align="center">I build useful software across web and backend systems, and enjoy turning ideas into working products.</p>
