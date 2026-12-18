@@ -1,11 +1,11 @@
 <h1 align="center">Jayesh Choudhary</h1>
 
 <p align="center">
-  <a href="https://portfolio-rho-hazel-aip764oal1.vercel.app"><img alt="Portfolio" src="assets/badges/portfolio.svg"></a>
-  <a href="https://x.com/jilu_choudhary"><img alt="X" src="assets/badges/x.svg"></a>
-  <a href="https://www.instagram.com/jayeshchoudhayy/"><img alt="Instagram" src="assets/badges/instagram.svg"></a>
-  <a href="https://github.com/choudharyjayesh668"><img alt="GitHub" src="assets/badges/github.svg"></a>
-  <a href="https://www.linkedin.com/in/jayesh-choudhary-8b7201360/"><img alt="LinkedIn" src="assets/badges/linkedin.svg"></a>
+  <a href="https://portfolio-rho-hazel-aip764oal1.vercel.app"><img alt="Portfolio" src="assets/badges/portfolio.svg" width="115" height="28"></a>
+  <a href="https://x.com/jilu_choudhary"><img alt="X" src="assets/badges/x.svg" width="49" height="28"></a>
+  <a href="https://www.instagram.com/jayeshchoudhayy/"><img alt="Instagram" src="assets/badges/instagram.svg" width="118" height="28"></a>
+  <a href="https://github.com/choudharyjayesh668"><img alt="GitHub" src="assets/badges/github.svg" width="91" height="28"></a>
+  <a href="https://www.linkedin.com/in/jayesh-choudhary-8b7201360/"><img alt="LinkedIn" src="assets/badges/linkedin.svg" width="103" height="28"></a>
 </p>
 
 <p align="center">I build useful software across web and backend systems, and enjoy turning ideas into working products.</p>
@@ -15,17 +15,17 @@
 <table align="center" width="100%" border="0" cellspacing="6" cellpadding="6">
 <tr>
 <td width="33%" align="center" valign="top">
-  <img src="assets/yugaantar.png" width="180" alt="Yugaantar event logo"><br>
+  <img src="assets/preview/yugaantar.webp" width="180" height="70" alt="Yugaantar event logo"><br>
   <strong>National-Level Hackathon · Top 8 (130 teams)</strong><br>
   <sub><a href="https://yugaantar.org">Official event page</a></sub>
 </td>
 <td width="33%" align="center" valign="top">
-  <img src="assets/zerohour.jpg" width="180" alt="ZeroHour hackathon logo"><br>
+  <img src="assets/preview/zerohour.webp" width="180" height="52" alt="ZeroHour hackathon logo"><br>
   <strong>State-Level Hackathon 2nd Place</strong><br>
   <sub><a href="https://unstop.com/p/zerohour-shunya-club-1797247">Official event page</a></sub>
 </td>
 <td width="33%" align="center" valign="top">
-  <img src="assets/machzero.jpg" width="180" alt="MachZero hackathon logo"><br>
+  <img src="assets/preview/machzero.webp" width="180" height="55" alt="MachZero hackathon logo"><br>
   <strong>2nd Place</strong><br>
   <sub><a href="https://machzero.vercel.app">Official event page</a></sub>
 </td>
@@ -37,7 +37,7 @@
 <table align="center" width="100%" border="0" cellspacing="6" cellpadding="6">
 <tr>
 <td width="100%" align="center" valign="top">
-  <img src="https://avatars.githubusercontent.com/u/476009?v=4" width="64" height="64" alt=""><br>
+  <img src="https://avatars.githubusercontent.com/u/476009?v=4&amp;s=128" width="64" height="64" alt=""><br>
   <strong>Adobe · React Spectrum</strong><br>
   Fixed missing accessible labels in custom fields and restored arrow positioning in popovers and tooltips.<br>
   <sub><a href="https://github.com/adobe/react-spectrum/pull/11126">Merged pull request #11126</a></sub>
@@ -50,7 +50,7 @@
 <table align="center" width="100%" border="0" cellspacing="6" cellpadding="6">
 <tr>
 <td width="33%" align="center" valign="top">
-  <img src="assets/projects/quickquit.png" width="80" height="80" alt=""><br>
+  <img src="assets/preview/quickquit.webp" width="80" height="80" alt=""><br>
   <strong>QuickQuit</strong><br>
   Quit open Mac apps with one keyboard shortcut.<br>
   <sub><a href="https://www.npmjs.com/package/quickquit">npm</a> · <a href="https://www.quickquit.site/">Website</a> · <a href="https://github.com/choudharyjayesh668/QuickQuit">Repository</a></sub>
@@ -62,7 +62,7 @@
   <sub><a href="https://j-drive.vercel.app/">Website</a> · <a href="https://github.com/choudharyjayesh668/J-Drive">Repository</a></sub>
 </td>
 <td width="33%" align="center" valign="top">
-  <img src="assets/projects/speakfree.png" width="80" height="80" alt=""><br>
+  <img src="assets/preview/speakfree.webp" width="80" height="80" alt=""><br>
   <strong>SpeakFree</strong><br>
   Dictate text in any Mac app by holding the Fn key.<br>
   <sub><a href="https://speakfree-website.vercel.app/">Website</a> · <a href="https://github.com/choudharyjayesh668/speakfree">Repository</a></sub>
