@@ -62,10 +62,10 @@
   <sub><a href="https://j-drive.vercel.app/">Website</a> · <a href="https://github.com/choudharyjayesh668/J-Drive">Repository</a></sub>
 </td>
 <td width="33%" align="center" valign="top">
-  <img src="assets/preview/speakfree.webp" width="80" height="80" alt=""><br>
-  <strong>SpeakFree</strong><br>
-  Dictate text in any Mac app by holding the Fn key.<br>
-  <sub><a href="https://speakfree-website.vercel.app/">Website</a> · <a href="https://github.com/choudharyjayesh668/speakfree">Repository</a></sub>
+  <img src="assets/projects/voltdex.svg" width="80" height="80" alt=""><br>
+  <strong>VoltDex</strong><br>
+  Search electrical product catalogues and prices offline on Android.<br>
+  <sub><a href="https://voltdex.vercel.app/">Website</a> · <a href="https://github.com/choudharyjayesh668/voltdex">Repository</a></sub>
 </td>
 </tr>
 </table>
